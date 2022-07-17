@@ -22,6 +22,5 @@ The system was developed by Aviv Aharon from the Image Processing Team (Drones C
 
 6. Run the clients
    Note: in order to run the client correctly, use the following command template:
-
-`PhotosFetcher_Client.py -t <server_ip_addr> -p <server_port> -d <duration>`, where "duration" means "how many seconds to wait between 2 photos that being taken from the current video?".
+    `PhotosFetcher_Client.py -t <server_ip_addr> -p <server_port> -d <duration>`, where "duration" means "how many seconds to wait between 2 photos that being taken from the current video?".
    **Alternative:** You can run the client with the `ClientLauncher.bat`, but you will have to change the hardcoded IP address for every client.
